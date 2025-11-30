@@ -1,0 +1,9 @@
+{
+  "query": "DELETE FROM fouling_history;\nDELETE FROM ship_positions;\nDELETE FROM ships;\nDELETE FROM route_history;\nDELETE FROM cleaning_records;\nDELETE FROM cleaning_recommendations;\nDELETE FROM operational_events;\nDELETE FROM sensor_data;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 5fagLk4Fm13Yh29.root --database fzrVfLkTqiimHSF8hNQorT --execute DELETE FROM fouling_history;\nDELETE FROM ship_positions;\nDELETE FROM ships;\nDELETE FROM route_history;\nDELETE FROM cleaning_records;\nDELETE FROM cleaning_recommendations;\nDELETE FROM operational_events;\nDELETE FROM sensor_data;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1230
+}

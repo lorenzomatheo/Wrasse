@@ -1,0 +1,9 @@
+{
+  "query": "DELETE FROM ships WHERE name = 'RENATO GOMES'",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 5fagLk4Fm13Yh29.root --database fzrVfLkTqiimHSF8hNQorT --execute DELETE FROM ships WHERE name = 'RENATO GOMES'",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 55
+}

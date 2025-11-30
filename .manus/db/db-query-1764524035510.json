@@ -1,0 +1,94 @@
+{
+  "query": "SELECT id, name FROM ships ORDER BY name",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 5fagLk4Fm13Yh29.root --database fzrVfLkTqiimHSF8hNQorT --execute SELECT id, name FROM ships ORDER BY name",
+  "rows": [
+    {
+      "id": "30019",
+      "name": "BRUNO LIMA"
+    },
+    {
+      "id": "30010",
+      "name": "CARLA SILVA"
+    },
+    {
+      "id": "30009",
+      "name": "DANIEL PEREIRA"
+    },
+    {
+      "id": "30014",
+      "name": "EDUARDO COSTA"
+    },
+    {
+      "id": "30004",
+      "name": "FELIPE RIBEIRO"
+    },
+    {
+      "id": "30020",
+      "name": "FÁBIO SANTOS"
+    },
+    {
+      "id": "30012",
+      "name": "GABRIELA MARTINS"
+    },
+    {
+      "id": "30005",
+      "name": "GISELLE CARVALHO"
+    },
+    {
+      "id": "30002",
+      "name": "HENRIQUE ALVES"
+    },
+    {
+      "id": "30017",
+      "name": "LUCAS MENDONÇA"
+    },
+    {
+      "id": "30008",
+      "name": "MARCOS CAVALCANTI"
+    },
+    {
+      "id": "30021",
+      "name": "MARIA VALENTINA"
+    },
+    {
+      "id": "30007",
+      "name": "PAULO MOURA"
+    },
+    {
+      "id": "30001",
+      "name": "RAFAEL SANTOS"
+    },
+    {
+      "id": "30006",
+      "name": "RAUL MARTINS"
+    },
+    {
+      "id": "30011",
+      "name": "RENATO GOMES"
+    },
+    {
+      "id": "30018",
+      "name": "RICARDO BARBOSA"
+    },
+    {
+      "id": "30013",
+      "name": "RODRIGO PINHEIRO"
+    },
+    {
+      "id": "30016",
+      "name": "ROMARIO SILVA"
+    },
+    {
+      "id": "30015",
+      "name": "THIAGO FERNANDES"
+    },
+    {
+      "id": "30003",
+      "name": "VICTOR OLIVEIRA"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\n30019\tBRUNO LIMA\n30010\tCARLA SILVA\n30009\tDANIEL PEREIRA\n30014\tEDUARDO COSTA\n30004\tFELIPE RIBEIRO\n30020\tFÁBIO SANTOS\n30012\tGABRIELA MARTINS\n30005\tGISELLE CARVALHO\n30002\tHENRIQUE ALVES\n30017\tLUCAS MENDONÇA\n30008\tMARCOS CAVALCANTI\n30021\tMARIA VALENTINA\n30007\tPAULO MOURA\n30001\tRAFAEL SANTOS\n30006\tRAUL MARTINS\n30011\tRENATO GOMES\n30018\tRICARDO BARBOSA\n30013\tRODRIGO PINHEIRO\n30016\tROMARIO SILVA\n30015\tTHIAGO FERNANDES\n30003\tVICTOR OLIVEIRA\n",
+  "stderr": "",
+  "execution_time_ms": 60
+}

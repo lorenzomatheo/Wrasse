@@ -1,0 +1,22 @@
+id,mmsi,name,country,state,city,shipType,length,beam,draft,deadweight,createdAt,updatedAt,foulingIndex,category,efficiencyLoss,extraFuelConsumption,extraCO2Emissions
+1,999000001,RAFAEL SANTOS,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,274.2,48.0,17.0,156628.0,new Date(),new Date(),80.0,critical,16.0,1200.0,3.77
+2,999000002,HENRIQUE ALVES,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,274.2,48.0,17.0,157700.0,new Date(),new Date(),90.0,critical,18.0,1350.0,4.24
+3,999000003,VICTOR OLIVEIRA,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,274.2,48.0,17.0,156492.0,new Date(),new Date(),30.0,clean,6.0,450.0,1.41
+4,999000004,FELIPE RIBEIRO,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,274.2,48.0,17.0,157700.0,new Date(),new Date(),80.0,critical,16.0,1200.0,3.77
+5,999000005,GISELLE CARVALHO,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,274.2,48.0,17.0,156504.0,new Date(),new Date(),10.0,clean,2.0,150.0,0.47
+6,999000006,RAUL MARTINS,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,274.2,48.0,17.0,156523.0,new Date(),new Date(),50.0,moderate,10.0,750.0,2.35
+7,999000007,PAULO MOURA,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,274.2,48.0,17.0,156547.0,new Date(),new Date(),80.0,critical,16.0,1200.0,3.77
+8,999000008,MARCOS CAVALCANTI,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,274.2,48.0,17.0,156733.0,new Date(),new Date(),5.0,clean,1.0,75.0,0.24
+9,999000009,DANIEL PEREIRA,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,249.0,43.8,15.0,114562.0,new Date(),new Date(),20.0,clean,4.0,300.0,0.94
+10,999000010,CARLA SILVA,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,249.0,43.8,15.0,114365.0,new Date(),new Date(),40.0,moderate,8.0,600.0,1.88
+11,999000011,RENATO GOMES,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,249.0,43.8,15.0,114481.0,new Date(),new Date(),100.0,critical,20.0,1500.0,4.71
+12,999000012,GABRIELA MARTINS,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,249.0,43.8,15.0,114441.0,new Date(),new Date(),0.0,clean,0.0,0.0,0.0
+13,999000013,RODRIGO PINHEIRO,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,249.0,43.8,15.0,114434.0,new Date(),new Date(),80.0,critical,16.0,1200.0,3.77
+14,999000014,EDUARDO COSTA,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,182.85,32.2,12.8,48501.0,new Date(),new Date(),10.0,clean,2.0,150.0,0.47
+15,999000015,THIAGO FERNANDES,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,182.85,32.2,12.8,48573.0,new Date(),new Date(),0.0,clean,0.0,0.0,0.0
+16,999000016,ROMARIO SILVA,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,182.85,32.2,12.8,48449.0,new Date(),new Date(),70.0,critical,14.0,1050.0,3.3
+17,999000017,LUCAS MENDONÇA,Brazil,Rio de Janeiro,Rio de Janeiro,Petroleiro,182.85,32.2,12.8,48573.0,new Date(),new Date(),0.0,clean,0.0,0.0,0.0
+18,999000018,RICARDO BARBOSA,Brazil,Rio de Janeiro,Rio de Janeiro,Gaseiro,117.63,19.2,5.8,5079.0,new Date(),new Date(),0.0,clean,0.0,0.0,0.0
+19,999000019,BRUNO LIMA,Brazil,Rio de Janeiro,Rio de Janeiro,Gaseiro,117.63,19.2,5.8,5095.0,new Date(),new Date(),60.0,moderate,12.0,900.0,2.83
+20,999000020,FÁBIO SANTOS,Brazil,Rio de Janeiro,Rio de Janeiro,Gaseiro,117.63,19.2,5.8,5092.0,new Date(),new Date(),0.0,clean,0.0,0.0,0.0
+21,999000021,MARIA VALENTINA,Brazil,Rio de Janeiro,Rio de Janeiro,Gaseiro,117.63,19.2,5.8,5097.0,new Date(),new Date(),0.0,clean,0.0,0.0,0.0

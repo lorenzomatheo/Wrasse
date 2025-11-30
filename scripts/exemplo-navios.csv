@@ -1,0 +1,13 @@
+mmsi,name,type,imo,country,port
+219000123,Ever Given,cargueiro,9811000,Panamá,Rotterdam
+219000456,MSC Gulsun,cargueiro,9811001,Panamá,Singapura
+219000789,COSCO Shipping Universe,cargueiro,9811002,Hong Kong,Shanghai
+219001012,Maersk Seatrade,cargueiro,9811003,Dinamarca,Los Angeles
+219001345,ONE Innovation,cargueiro,9811004,Japão,Tóquio
+219001678,Suez Max,petroleiro,9811005,Libéria,Dubai
+219001901,VLCC Prestige,petroleiro,9811006,Panamá,Singapura
+219002234,Aframax Trader,petroleiro,9811007,Malta,Roterdã
+219002567,Panamax Carrier,graneleiro,9811008,Libéria,Hamburgo
+219002890,Capesize Bulk,graneleiro,9811009,Panamá,Santos
+219003123,Handymax Vessel,graneleiro,9811010,Brasil,Rio de Janeiro
+219003456,Supramax Trader,graneleiro,9811011,Singapura,Hong Kong

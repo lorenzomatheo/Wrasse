@@ -1,0 +1,9 @@
+{
+  "query": "INSERT INTO ship_positions (shipId, latitude, longitude, speed, timestamp) VALUES \n(1, -34.4079167, 26.4882333, 14.67, NOW()),\n(2, -23.122, -44.3678333, 11.05, NOW()),\n(4, 9.0943333, 73.0846667, 14.48, NOW()),\n(5, -13.2251667, -38.5501667, 8.29, NOW()),\n(6, -28.9998333, 35.5508333, 13.0, NOW()),\n(9, 36.0201667, -0.3285, 16.13, NOW()),\n(11, 6.6433333, 64.72, 13.13, NOW()),\n(13, -24.0263333, -46.3523333, 12.86, NOW()),\n(19, -4.2656667, -36.834, 11.88, NOW()),\n(20, -2.2426667, -42.4371667, 12.38, NOW()),\n(21, -8.2593333, -34.7923333, 12.39, NOW());",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 5fagLk4Fm13Yh29.root --database fzrVfLkTqiimHSF8hNQorT --execute INSERT INTO ship_positions (shipId, latitude, longitude, speed, timestamp) VALUES \n(1, -34.4079167, 26.4882333, 14.67, NOW()),\n(2, -23.122, -44.3678333, 11.05, NOW()),\n(4, 9.0943333, 73.0846667, 14.48, NOW()),\n(5, -13.2251667, -38.5501667, 8.29, NOW()),\n(6, -28.9998333, 35.5508333, 13.0, NOW()),\n(9, 36.0201667, -0.3285, 16.13, NOW()),\n(11, 6.6433333, 64.72, 13.13, NOW()),\n(13, -24.0263333, -46.3523333, 12.86, NOW()),\n(19, -4.2656667, -36.834, 11.88, NOW()),\n(20, -2.2426667, -42.4371667, 12.38, NOW()),\n(21, -8.2593333, -34.7923333, 12.39, NOW());",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 67
+}

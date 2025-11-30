@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE ships SET name = 'LUCAS MEDONCA' WHERE name = 'LUCAS MENDONÇA'; UPDATE ships SET name = 'THIAGO FERNANDE' WHERE name = 'THIAGO FERNANDES';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 5fagLk4Fm13Yh29.root --database fzrVfLkTqiimHSF8hNQorT --execute UPDATE ships SET name = 'LUCAS MEDONCA' WHERE name = 'LUCAS MENDONÇA'; UPDATE ships SET name = 'THIAGO FERNANDE' WHERE name = 'THIAGO FERNANDES';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 69
+}
